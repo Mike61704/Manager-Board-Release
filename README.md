@@ -8,7 +8,7 @@ Manager Board is a local-first Windows desktop application built for managers wh
 
 > Manager Board keeps its source code private. This public repository is the official home for product information, signed Windows installer releases, and public non-sensitive product support.
 
-Current stable release: **[v2.21.1 - Workfront Task Owner Hours](https://github.com/Mike61704/Manager-Board-Release/releases/tag/v2.21.1)**. Review and publish hours for each task’s primary Workfront owner.
+Current stable release: **[v2.21.2 - Shared Task Hours](https://github.com/Mike61704/Manager-Board-Release/releases/tag/v2.21.2)**. Review and publish hours for each task’s primary Workfront owner.
 
 ## What Manager Board does
 
