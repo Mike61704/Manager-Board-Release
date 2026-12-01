@@ -8,7 +8,7 @@ Manager Board is a local-first Windows desktop application built for managers wh
 
 > Manager Board keeps its source code private. This public repository is the official home for product information, signed Windows installer releases, and public non-sensitive product support.
 
-Current stable release: **[v2.20.8 — CPU Recommendation Context Capacity](https://github.com/Mike61704/Manager-Board-Release/releases/tag/v2.20.8)**. Complete CPU context and structured-response budget checks.
+Current stable release: **[v2.21.0 - Project Task Time Logging](https://github.com/Mike61704/Manager-Board-Release/releases/tag/v2.21.0)**. Log project task time in 15-minute increments and sync hours with Workfront.
 
 ## What Manager Board does
 
